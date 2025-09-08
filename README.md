@@ -1,2 +1,2 @@
 # dryBeans
-Classify dry beans, using both knn and nn.
+Classify dry beans using Tensorflow knn and nn and visualizing results with seaborn.
